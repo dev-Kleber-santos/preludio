@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prelúdio - Planejamento & Estilo de Casamentos</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,400&family=Montserrat:wght@300;400;500&family=Great+Vibes&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: #FDFBF7; 
+            color: #2C2C2C;
+            overflow-x: hidden;
+        }
+        h1, h2, h3, h4, .serif-font {
+            font-family: 'Cormorant Garamond', serif;
+        }
+        .script-font {
+            font-family: 'Great Vibes', cursive;
+        }
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s ease-out;
+        }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #FDFBF7; 
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #9E9D89; 
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #2C2C2C; 
+        }
+    </style>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'wedding-beige': '#E8E4D9',
+                        'wedding-olive': '#9E9D89',
+                        'wedding-dark': '#2C2C2C',
+                        'wedding-light': '#FDFBF7'
+                    },
+                    spacing: {
+                        '128': '32rem',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="antialiased">
+    <nav class="w-full py-6 px-6 md:px-12 flex justify-between items-center fixed top-0 bg-wedding-light/95 backdrop-blur-sm z-50 transition-all duration-300" id="navbar">
+        <div class="logo">
+            <h1 class="text-2xl font-bold tracking-[0.2em] text-wedding-dark">Prelúdio</h1>
+            <p class="text-[0.55rem] tracking-[0.3em] uppercase text-wedding-olive mt-1">Planejamento & Estilo</p>
+        </div>
+        
+        <div class="hidden md:flex space-x-10 items-center">
+            <a href="#home" class="text-xs font-medium tracking-[0.15em] hover:text-wedding-olive transition duration-300 relative group">
+                INÍCIO
+                <span class="absolute -bottom-2 left-0 w-0 h-0.5 bg-wedding-olive transition-all duration-300 group-hover:w-full"></span>
+            </a>
+            <a href="#about" class="text-xs font-medium tracking-[0.15em] hover:text-wedding-olive transition duration-300 relative group">
+                SOBRE NÓS
+                <span class="absolute -bottom-2 left-0 w-0 h-0.5 bg-wedding-olive transition-all duration-300 group-hover:w-full"></span>
+            </a>
+            <a href="#services" class="text-xs font-medium tracking-[0.15em] hover:text-wedding-olive transition duration-300 relative group">
+                SERVIÇOS
+                <span class="absolute -bottom-2 left-0 w-0 h-0.5 bg-wedding-olive transition-all duration-300 group-hover:w-full"></span>
+            </a>
+            <a href="portfolio.html" class="text-xs font-medium tracking-[0.15em] hover:text-wedding-olive transition duration-300 relative group">
+                PORTFÓLIO
+                <span class="absolute -bottom-2 left-0 w-0 h-0.5 bg-wedding-olive transition-all duration-300 group-hover:w-full"></span>
+            </a>
+            <a href="#contact" class="text-xs font-medium tracking-[0.15em] hover:text-wedding-olive transition duration-300 relative group">
+                CONTATO
+                <span class="absolute -bottom-2 left-0 w-0 h-0.5 bg-wedding-olive transition-all duration-300 group-hover:w-full"></span>
+            </a>
+        </div>
+
+        <div class="md:hidden cursor-pointer" onclick="toggleMobileMenu()">
+            <svg class="w-6 h-6 text-wedding-dark" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+        </div>
+    </nav>
+
+    <div id="mobile-menu" class="fixed inset-0 bg-wedding-light z-40 transform translate-x-full transition-transform duration-300 flex flex-col items-center justify-center space-y-8">
+        <button onclick="toggleMobileMenu()" class="absolute top-8 right-8 text-wedding-dark">
+             <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M6 18L18 6M6 6l12 12"></path></svg>
+        </button>
+        <a href="#home" onclick="toggleMobileMenu()" class="serif-font text-3xl text-wedding-dark hover:text-wedding-olive transition">Início</a>
+        <a href="#about" onclick="toggleMobileMenu()" class="serif-font text-3xl text-wedding-dark hover:text-wedding-olive transition">Sobre Nós</a>
+        <a href="#services" onclick="toggleMobileMenu()" class="serif-font text-3xl text-wedding-dark hover:text-wedding-olive transition">Serviços</a>
+        <a href="portfolio.html" onclick="toggleMobileMenu()" class="serif-font text-3xl text-wedding-dark hover:text-wedding-olive transition">Portfólio</a>
+        <a href="#contact" onclick="toggleMobileMenu()" class="serif-font text-3xl text-wedding-dark hover:text-wedding-olive transition">Contato</a>
+    </div>
+
+    <section id="home" class="pt-32 pb-20 px-6 md:px-12 max-w-[90rem] mx-auto min-h-screen flex flex-col justify-center">
+        <div class="text-center mb-12 md:mb-20 reveal">
+            <h2 class="script-font text-6xl md:text-8xl text-wedding-olive mb-[-1.5rem] md:mb-[-2.5rem] relative z-10 transform -rotate-3 inline-block">O Casamento dos Sonhos</h2>
+            <h1 class="serif-font text-5xl md:text-8xl tracking-[0.15em] text-wedding-dark uppercase relative z-0">Começa Aqui</h1>
+            <div class="flex justify-center gap-6 mt-8 text-wedding-olive opacity-60">
+                <span class="text-xl">✦</span><span class="text-sm mt-1">✦</span><span class="text-xl">✦</span>
+            </div>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch reveal">
+            <div class="lg:col-span-6 h-[50vh] lg:h-[75vh] overflow-hidden group">
+                <img src="/img/casalpaisagem.webp" alt="Noivos na montanha ao pôr do sol" class="w-full h-full object-cover rounded-sm transform group-hover:scale-105 transition duration-1000 ease-in-out">
+            </div>
+            
+            <div class="lg:col-span-6 flex flex-col gap-8 h-full">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-8 h-auto lg:h-[45%] items-center">
+                    <div class="h-64 sm:h-full overflow-hidden group order-2 sm:order-1">
+                        <img src="/img/jeremy-wong-weddings-K8KiCHh4WU4-unsplash.webp" alt="Altar ao ar livre" class="w-full h-full object-cover rounded-sm transform group-hover:scale-105 transition duration-1000 ease-in-out">
+                    </div>
+                    <div class="p-2 sm:p-6 flex flex-col justify-center order-1 sm:order-2">
+                        <p class="text-xs md:text-sm text-gray-600 leading-loose mb-8 font-light text-justify">
+                            Criamos celebrações inesquecíveis que refletem a sua essência. Nossa abordagem de design editorial transforma o seu grande dia em uma obra de arte viva, onde cada detalhe conta a sua história de amor.
+                        </p>
+                        <a href="portfolio.html" class="inline-block border border-wedding-olive text-wedding-olive px-8 py-3 text-xs tracking-[0.2em] uppercase hover:bg-wedding-olive hover:text-white transition-all duration-300 w-max text-center">
+                            Ver Portfólio
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="h-64 lg:h-[50%] overflow-hidden group relative">
+                     <img src="/img/maosdadas.webp" alt="Mãos dadas" class="w-full h-full object-cover rounded-sm transform group-hover:scale-105 transition duration-1000 ease-in-out">
+                     <div class="absolute bottom-4 left-4 text-white text-xs tracking-[0.2em] uppercase mix-blend-difference">Nosso Processo ✦</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="bg-wedding-olive text-wedding-light py-24 px-6 md:px-12 mt-12">
+        <div class="max-w-[90rem] mx-auto">
+            <div class="mb-20 relative text-center reveal">
+                <h2 class="serif-font text-5xl md:text-[8rem] uppercase tracking-widest opacity-10 absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-full z-0 pointer-events-none whitespace-nowrap">Muito mais que planner</h2>
+                <h3 class="script-font text-5xl md:text-7xl text-wedding-beige relative z-10">Somos Seus Parceiros</h3>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center reveal">
+                <div class="lg:col-span-3 flex flex-col justify-center lg:pr-6 order-2 lg:order-1">
+                     <h4 class="serif-font text-3xl md:text-4xl mb-6 text-wedding-beige">Sobre Nós</h4>
+                     <p class="text-xs font-light leading-loose text-wedding-light/80 mb-8 text-justify">
+                        Acreditamos que o planejamento de um casamento deve ser tão bonito quanto o próprio dia. Nossa equipe se dedica a criar experiências imersivas, fundindo design de interiores, moda e arte para criar casamentos que são verdadeiramente únicos e editoriais.
+                     </p>
+                     <div class="overflow-hidden h-48 group">
+                        <img src="/img/baloes.webp" alt="Mesa decorada" class="w-full h-full object-cover rounded-sm opacity-90 transform group-hover:scale-105 transition duration-700">
+                     </div>
+                </div>
+
+                <div class="lg:col-span-6 h-[70vh] order-1 lg:order-2 overflow-hidden group relative">
+                    <img src="/img/casalkiss.webp" alt="Noiva com balões" class="w-full h-full object-cover object-top rounded-sm shadow-2xl transform group-hover:scale-105 transition duration-1000">
+                    <div class="absolute inset-0 border border-white/20 m-4 pointer-events-none"></div>
+                </div>
+
+                <div class="lg:col-span-3 flex flex-col justify-center lg:pl-6 order-3 lg:order-3">
+                    <div class="overflow-hidden h-64 mb-8 group">
+                        <img src="/img/aliancaeflor.webp" alt="Alianças e buquê" class="w-full h-full object-cover rounded-sm opacity-90 transform group-hover:scale-105 transition duration-700">
+                    </div>
+                    <p class="text-xs font-light leading-loose text-wedding-light/80 mb-10 text-justify">
+                        Cada casal tem uma narrativa. Nosso papel é traduzir essa narrativa em texturas, cores, sons e momentos, garantindo uma curadoria impecável do início ao fim.
+                    </p>
+                    <a href="#services" class="bg-wedding-beige text-wedding-dark px-8 py-4 text-xs tracking-[0.2em] uppercase font-medium hover:bg-white transition-colors text-center w-full block">
+                        Mais Informações
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="bg-wedding-beige py-24 px-6 md:px-12 border-t border-b border-white/40">
+        <div class="max-w-4xl mx-auto text-center reveal">
+            <h2 class="serif-font text-5xl md:text-7xl text-wedding-dark mb-4">Como <span class="script-font text-6xl md:text-8xl text-wedding-olive align-middle ml-2">Funciona</span></h2>
+            
+            <div class="mt-20 max-w-2xl mx-auto">
+                <ul class="space-y-0 text-left">
+                    <li class="border-b border-wedding-olive/40 py-6 flex items-center justify-between group cursor-pointer hover:pl-4 transition-all duration-300">
+                        <span class="text-sm md:text-base tracking-[0.15em] uppercase text-wedding-dark font-medium group-hover:text-wedding-olive transition-colors">1. Reunião de Descoberta</span>
+                        <span class="text-wedding-olive opacity-0 group-hover:opacity-100 transition-opacity transform group-hover:rotate-90 duration-300">✦</span>
+                    </li>
+                    <li class="border-b border-wedding-olive/40 py-6 flex items-center justify-between group cursor-pointer hover:pl-4 transition-all duration-300">
+                        <span class="text-sm md:text-base tracking-[0.15em] uppercase text-wedding-dark font-medium group-hover:text-wedding-olive transition-colors">2. Moodboard & Proposta</span>
+                        <span class="text-wedding-olive opacity-0 group-hover:opacity-100 transition-opacity transform group-hover:rotate-90 duration-300">✦</span>
+                    </li>
+                    <li class="border-b border-wedding-olive/40 py-6 flex items-center justify-between group cursor-pointer hover:pl-4 transition-all duration-300">
+                        <span class="text-sm md:text-base tracking-[0.15em] uppercase text-wedding-dark font-medium group-hover:text-wedding-olive transition-colors">3. Execução & Ensaio</span>
+                        <span class="text-wedding-olive opacity-0 group-hover:opacity-100 transition-opacity transform group-hover:rotate-90 duration-300">✦</span>
+                    </li>
+                    <li class="border-b border-wedding-olive/40 py-6 flex items-center justify-between group cursor-pointer hover:pl-4 transition-all duration-300">
+                        <span class="text-sm md:text-base tracking-[0.15em] uppercase text-wedding-dark font-medium group-hover:text-wedding-olive transition-colors">4. Celebre o Seu Grande Dia</span>
+                        <span class="text-wedding-olive opacity-0 group-hover:opacity-100 transition-opacity transform group-hover:rotate-90 duration-300">✦</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="py-24 px-6 md:px-12 max-w-[90rem] mx-auto">
+        <div class="text-center mb-20 reveal">
+            <h2 class="serif-font text-5xl md:text-7xl text-wedding-dark uppercase tracking-widest">Pacotes Sob Medida</h2>
+            <h3 class="script-font text-5xl md:text-6xl text-wedding-olive mt-[-1rem]">Para Cada Casal</h3>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-10 md:gap-6 lg:gap-12 reveal">
+            <div class="group flex flex-col">
+                <div class="h-96 overflow-hidden rounded-sm mb-6 relative">
+                    <img src="/img/full.webp" alt="Decoração Full Service" class="w-full h-full object-cover transform group-hover:scale-105 transition duration-1000">
+                    <div class="absolute inset-0 bg-black/10 group-hover:bg-transparent transition duration-500"></div>
+                </div>
+                <div class="text-center px-4 flex-grow flex flex-col">
+                    <h4 class="serif-font text-3xl text-wedding-dark mb-4">Serviço Completo</h4>
+                    <p class="text-xs text-gray-500 font-light leading-loose mb-8 flex-grow">
+                        Da escolha do local até a última dança. Cuidamos de cada detalhe logístico e visual para que você possa apenas aproveitar o processo.
+                    </p>
+                    <a href="#" class="inline-block text-[0.65rem] tracking-[0.2em] uppercase text-wedding-olive font-medium border-b border-wedding-olive pb-1 hover:text-wedding-dark hover:border-wedding-dark transition-colors mx-auto">Explorar</a>
+                </div>
+            </div>
+
+            <div class="group flex flex-col md:mt-16">
+                <div class="h-96 overflow-hidden rounded-sm mb-6 relative">
+                    <img src="/img/aliança.webp" alt="Alianças Design" class="w-full h-full object-cover transform group-hover:scale-105 transition duration-1000">
+                    <div class="absolute inset-0 bg-black/10 group-hover:bg-transparent transition duration-500"></div>
+                </div>
+                <div class="text-center px-4 flex-grow flex flex-col">
+                    <h4 class="serif-font text-3xl text-wedding-dark mb-4">Design & Estilo</h4>
+                    <p class="text-xs text-gray-500 font-light leading-loose mb-8 flex-grow">
+                        Perfeito para casais que já resolveram a logística, mas precisam de ajuda para dar vida à sua visão visual e criar uma estética coesa.
+                    </p>
+                    <a href="#" class="inline-block text-[0.65rem] tracking-[0.2em] uppercase text-wedding-olive font-medium border-b border-wedding-olive pb-1 hover:text-wedding-dark hover:border-wedding-dark transition-colors mx-auto">Explorar</a>
+                </div>
+            </div>
+
+            <div class="group flex flex-col">
+                <div class="h-96 overflow-hidden rounded-sm mb-6 relative">
+                    <img src="/img/nós fazemos.webp" alt="Coordenação do Dia" class="w-full h-full object-cover transform group-hover:scale-105 transition duration-1000">
+                    <div class="absolute inset-0 bg-black/10 group-hover:bg-transparent transition duration-500"></div>
+                </div>
+                <div class="text-center px-4 flex-grow flex flex-col">
+                    <h4 class="serif-font text-3xl text-wedding-dark mb-4">Coordenação do Dia</h4>
+                    <p class="text-xs text-gray-500 font-light leading-loose mb-8 flex-grow">
+                        Você planejou tudo, agora deixe-nos executar perfeitamente enquanto você brinda com champanhe com seus convidados.
+                    </p>
+                    <a href="#" class="inline-block text-[0.65rem] tracking-[0.2em] uppercase text-wedding-olive font-medium border-b border-wedding-olive pb-1 hover:text-wedding-dark hover:border-wedding-dark transition-colors mx-auto">Explorar</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact" class="bg-wedding-dark text-wedding-beige py-20 px-6 md:px-12 mt-12">
+        <div class="max-w-[90rem] mx-auto grid grid-cols-1 md:grid-cols-12 gap-12 lg:gap-8">
+            <div class="md:col-span-12 lg:col-span-4 pr-0 lg:pr-12">
+                 <h1 class="text-4xl font-bold tracking-[0.2em] text-white mb-2">Prelúdio</h1>
+                 <p class="text-[0.6rem] tracking-[0.3em] uppercase text-wedding-olive mb-8">Planejamento & Estilo</p>
+                 <p class="text-xs font-light text-wedding-beige/70 leading-loose">Transformando o dia dos seus sonhos em uma bela realidade, um detalhe meticulosamente planejado de cada vez.</p>
+            </div>
+
+            <div class="md:col-span-4 lg:col-span-2">
+                <h4 class="serif-font text-2xl mb-8 text-white">Links</h4>
+                <ul class="space-y-4 text-xs font-light tracking-wide">
+                    <li><a href="#home" class="hover:text-white hover:translate-x-1 inline-block transition-transform">Início</a></li>
+                    <li><a href="#about" class="hover:text-white hover:translate-x-1 inline-block transition-transform">Sobre</a></li>
+                    <li><a href="#services" class="hover:text-white hover:translate-x-1 inline-block transition-transform">Serviços</a></li>
+                    <li><a href="portfolio.html" class="hover:text-white hover:translate-x-1 inline-block transition-transform">Portfólio</a></li>
+                </ul>
+            </div>
+
+            <div class="md:col-span-4 lg:col-span-3">
+                <h4 class="serif-font text-2xl mb-8 text-white">Contato</h4>
+                <ul class="space-y-4 text-xs font-light tracking-wide">
+                    <li class="hover:text-white transition-colors cursor-pointer">ola@Prelúdio.com.br</li>
+                    <li class="hover:text-white transition-colors cursor-pointer">+55 (11) 99999-9999</li>
+                    <li class="leading-relaxed">Av. Paulista, 1000<br>São Paulo, SP</li>
+                </ul>
+            </div>
+
+            <div class="md:col-span-4 lg:col-span-3">
+                 <h4 class="serif-font text-2xl mb-8 text-white">Newsletter</h4>
+                 <p class="text-xs font-light text-wedding-beige/70 mb-6">Receba inspirações editoriais no seu e-mail.</p>
+                 <form class="flex flex-col gap-4">
+                     <input type="email" placeholder="Seu endereço de e-mail" class="bg-transparent border-b border-wedding-beige/30 py-3 text-xs focus:outline-none focus:border-wedding-olive text-white placeholder-wedding-beige/40 transition-colors">
+                     <button type="button" class="text-left text-xs tracking-[0.2em] uppercase text-wedding-olive mt-2 hover:text-white transition-colors w-max flex items-center gap-2 group">
+                        Inscrever-se
+                        <svg class="w-4 h-4 transform group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+                     </button>
+                 </form>
+            </div>
+        </div>
+
+        <div class="max-w-[90rem] mx-auto mt-20 pt-8 border-t border-wedding-beige/10 flex flex-col md:flex-row justify-between items-center text-[0.6rem] tracking-[0.2em] uppercase font-light text-wedding-beige/40">
+            <p>&copy; 2026 Prelúdio Wedding Planners. Todos os direitos reservados.</p>
+            <div class="flex gap-6 mt-6 md:mt-0">
+                <a href="#" class="hover:text-wedding-olive transition-colors">Instagram</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function toggleMobileMenu() {
+            const menu = document.getElementById('mobile-menu');
+            if (menu.classList.contains('translate-x-full')) {
+                menu.classList.remove('translate-x-full');
+            } else {
+                menu.classList.add('translate-x-full');
+            }
+        }
+
+        window.addEventListener('scroll', () => {
+            const nav = document.getElementById('navbar');
+            if (window.scrollY > 50) {
+                nav.classList.add('shadow-sm');
+                nav.classList.replace('py-6', 'py-4');
+            } else {
+                nav.classList.remove('shadow-sm');
+                nav.classList.replace('py-4', 'py-6');
+            }
+        });
+
+        function reveal() {
+            var reveals = document.querySelectorAll(".reveal");
+            for (var i = 0; i < reveals.length; i++) {
+                var windowHeight = window.innerHeight;
+                var elementTop = reveals[i].getBoundingClientRect().top;
+                var elementVisible = 100;
+
+                if (elementTop < windowHeight - elementVisible) {
+                    reveals[i].classList.add("active");
+                }
+            }
+        }
+
+        window.addEventListener("scroll", reveal);
+        reveal();
+    </script>
+</body>
+</html>

@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio - Prelúdio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,400&family=Montserrat:wght@300;400;500&family=Great+Vibes&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: #FDFBF7; 
+            color: #2C2C2C;
+            overflow-x: hidden;
+        }
+        h1, h2, h3, h4, .serif-font {
+            font-family: 'Cormorant Garamond', serif;
+        }
+        .script-font {
+            font-family: 'Great Vibes', cursive;
+        }
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s ease-out;
+        }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #FDFBF7; 
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #9E9D89; 
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #2C2C2C; 
+        }
+    </style>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'wedding-beige': '#E8E4D9',
+                        'wedding-olive': '#9E9D89',
+                        'wedding-dark': '#2C2C2C',
+                        'wedding-light': '#FDFBF7'
+                    },
+                    spacing: {
+                        '128': '32rem',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="antialiased">
+    <nav class="w-full py-6 px-6 md:px-12 flex justify-between items-center fixed top-0 bg-wedding-light/95 backdrop-blur-sm z-50 transition-all duration-300" id="navbar">
+        <div class="logo">
+            <h1 class="text-2xl font-bold tracking-[0.2em] text-wedding-dark">Prelúdio</h1>
+            <p class="text-[0.55rem] tracking-[0.3em] uppercase text-wedding-olive mt-1">Planejamento & Estilo</p>
+        </div>
+        
+        <div class="hidden md:flex space-x-10 items-center">
+            <a href="index.html#home" class="text-xs font-medium tracking-[0.15em] hover:text-wedding-olive transition duration-300 relative group">
+                INÍCIO
+                <span class="absolute -bottom-2 left-0 w-0 h-0.5 bg-wedding-olive transition-all duration-300 group-hover:w-full"></span>
+            </a>
+            <a href="index.html#about" class="text-xs font-medium tracking-[0.15em] hover:text-wedding-olive transition duration-300 relative group">
+                SOBRE NÓS
+                <span class="absolute -bottom-2 left-0 w-0 h-0.5 bg-wedding-olive transition-all duration-300 group-hover:w-full"></span>
+            </a>
+            <a href="index.html#services" class="text-xs font-medium tracking-[0.15em] hover:text-wedding-olive transition duration-300 relative group">
+                SERVIÇOS
+                <span class="absolute -bottom-2 left-0 w-0 h-0.5 bg-wedding-olive transition-all duration-300 group-hover:w-full"></span>
+            </a>
+            <a href="#" class="text-xs font-medium tracking-[0.15em] text-wedding-olive transition duration-300 relative">
+                PORTFÓLIO
+                <span class="absolute -bottom-2 left-0 w-full h-0.5 bg-wedding-olive"></span>
+            </a>
+            <a href="index.html#contact" class="text-xs font-medium tracking-[0.15em] hover:text-wedding-olive transition duration-300 relative group">
+                CONTATO
+                <span class="absolute -bottom-2 left-0 w-0 h-0.5 bg-wedding-olive transition-all duration-300 group-hover:w-full"></span>
+            </a>
+        </div>
+
+        <div class="md:hidden cursor-pointer" onclick="toggleMobileMenu()">
+            <svg class="w-6 h-6 text-wedding-dark" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+        </div>
+    </nav>
+
+    <div id="mobile-menu" class="fixed inset-0 bg-wedding-light z-40 transform translate-x-full transition-transform duration-300 flex flex-col items-center justify-center space-y-8">
+        <button onclick="toggleMobileMenu()" class="absolute top-8 right-8 text-wedding-dark">
+             <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M6 18L18 6M6 6l12 12"></path></svg>
+        </button>
+        <a href="index.html#home" class="serif-font text-3xl text-wedding-dark hover:text-wedding-olive transition">Início</a>
+        <a href="index.html#about" class="serif-font text-3xl text-wedding-dark hover:text-wedding-olive transition">Sobre Nós</a>
+        <a href="index.html#services" class="serif-font text-3xl text-wedding-dark hover:text-wedding-olive transition">Serviços</a>
+        <a href="#" class="serif-font text-3xl text-wedding-olive">Portfólio</a>
+        <a href="index.html#contact" class="serif-font text-3xl text-wedding-dark hover:text-wedding-olive transition">Contato</a>
+    </div>
+
+    <section class="pt-40 pb-24 px-6 md:px-12 max-w-[90rem] mx-auto reveal min-h-screen">
+        <div class="text-center mb-16">
+            <h2 class="serif-font text-5xl md:text-7xl text-wedding-dark uppercase tracking-widest">Nosso Portfólio</h2>
+            <h3 class="script-font text-4xl md:text-5xl text-wedding-olive mt-[-1rem]">Histórias de Amor</h3>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 auto-rows-[300px]">
+            <div class="group relative overflow-hidden rounded-sm cursor-pointer lg:col-span-2" onclick="openGallery('marina-joao', 'Marina & João', 'Fazenda Histórica')">
+                <img src="/img/marinaejoao.webp" alt="Casamento 1" class="w-full h-full object-cover transform group-hover:scale-105 transition duration-1000">
+                <div class="absolute inset-0 bg-black/20 group-hover:bg-black/40 transition duration-500 flex flex-col justify-end p-6">
+                    <p class="text-wedding-beige text-[0.6rem] tracking-[0.2em] uppercase mb-1">Fazenda Histórica</p>
+                    <h4 class="serif-font text-3xl text-white">Marina & João</h4>
+                </div>
+            </div>
+
+            <div class="group relative overflow-hidden rounded-sm cursor-pointer row-span-2" onclick="openGallery('sofia-lucas', 'Sofia & Lucas', 'Clássico Urbano')">
+                <img src="/img/sofiaelucas.webp" alt="Casamento 2" class="w-full h-full object-cover transform group-hover:scale-105 transition duration-1000">
+                <div class="absolute inset-0 bg-black/20 group-hover:bg-black/40 transition duration-500 flex flex-col justify-end p-6">
+                    <p class="text-wedding-beige text-[0.6rem] tracking-[0.2em] uppercase mb-1">Clássico Urbano</p>
+                    <h4 class="serif-font text-3xl text-white">Sofia & Lucas</h4>
+                </div>
+            </div>
+
+            <div class="group relative overflow-hidden rounded-sm cursor-pointer" onclick="openGallery('camila-pedro', 'Camila & Pedro', 'Destination Wedding')">
+                <img src="/img/camilaepedro.webp" alt="Casamento 3" class="w-full h-full object-cover transform group-hover:scale-105 transition duration-1000">
+                <div class="absolute inset-0 bg-black/20 group-hover:bg-black/40 transition duration-500 flex flex-col justify-end p-6">
+                    <p class="text-wedding-beige text-[0.6rem] tracking-[0.2em] uppercase mb-1">Destination Wedding</p>
+                    <h4 class="serif-font text-3xl text-white">Camila & Pedro</h4>
+                </div>
+            </div>
+
+            <div class="group relative overflow-hidden rounded-sm cursor-pointer" onclick="openGallery('isabela-thiago', 'Isabela & Thiago', 'Jardim Botânico')">
+                <img src="/img/isabelaethiago.webp" alt="Casamento 4" class="w-full h-full object-cover transform group-hover:scale-105 transition duration-1000">
+                <div class="absolute inset-0 bg-black/20 group-hover:bg-black/40 transition duration-500 flex flex-col justify-end p-6">
+                    <p class="text-wedding-beige text-[0.6rem] tracking-[0.2em] uppercase mb-1">Jardim Botânico</p>
+                    <h4 class="serif-font text-3xl text-white">Isabela & Thiago</h4>
+                </div>
+            </div>
+
+            <div class="group relative overflow-hidden rounded-sm cursor-pointer lg:col-span-2 row-span-2" onclick="openGallery('ana-rafael', 'Ana & Rafael', 'Praia Romântica')">
+                <img src="/img/anaerafael.webp" alt="Casamento 5" class="w-full h-full object-cover transform group-hover:scale-105 transition duration-1000">
+                <div class="absolute inset-0 bg-black/20 group-hover:bg-black/40 transition duration-500 flex flex-col justify-end p-8">
+                    <p class="text-wedding-beige text-[0.6rem] tracking-[0.2em] uppercase mb-1">Praia Romântica</p>
+                    <h4 class="serif-font text-4xl text-white">Ana & Rafael</h4>
+                </div>
+            </div>
+
+            <div class="group relative overflow-hidden rounded-sm cursor-pointer" onclick="openGallery('luiza-marcos', 'Luiza & Marcos', 'Jardim Botânico')">
+                <img src="/img/luisaemarcos.webp" alt="Casamento 6" class="w-full h-full object-cover transform group-hover:scale-105 transition duration-1000">
+                <div class="absolute inset-0 bg-black/20 group-hover:bg-black/40 transition duration-500 flex flex-col justify-end p-6">
+                    <p class="text-wedding-beige text-[0.6rem] tracking-[0.2em] uppercase mb-1">Jardim Botânico</p>
+                    <h4 class="serif-font text-3xl text-white">Luiza & Marcos</h4>
+                </div>
+            </div>
+
+            <div class="group relative overflow-hidden rounded-sm cursor-pointer" onclick="openGallery('julia-fernando', 'Julia & Fernando', 'Elopement nas Montanhas')">
+                <img src="/img/juliaefernando.webp" alt="Casamento 7" class="w-full h-full object-cover transform group-hover:scale-105 transition duration-1000">
+                <div class="absolute inset-0 bg-black/20 group-hover:bg-black/40 transition duration-500 flex flex-col justify-end p-6">
+                    <p class="text-wedding-beige text-[0.6rem] tracking-[0.2em] uppercase mb-1">Elopement nas Montanhas</p>
+                    <h4 class="serif-font text-3xl text-white">Julia & Fernando</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-wedding-dark text-wedding-beige py-20 px-6 md:px-12">
+        <div class="max-w-[90rem] mx-auto grid grid-cols-1 md:grid-cols-12 gap-12 lg:gap-8">
+            <div class="md:col-span-12 lg:col-span-4 pr-0 lg:pr-12">
+                 <h1 class="text-4xl font-bold tracking-[0.2em] text-white mb-2">Prelúdio</h1>
+                 <p class="text-[0.6rem] tracking-[0.3em] uppercase text-wedding-olive mb-8">Planejamento & Estilo</p>
+                 <p class="text-xs font-light text-wedding-beige/70 leading-loose">Transformando o dia dos seus sonhos em uma bela realidade, um detalhe meticulosamente planejado de cada vez.</p>
+            </div>
+
+            <div class="md:col-span-4 lg:col-span-2">
+                <h4 class="serif-font text-2xl mb-8 text-white">Links</h4>
+                <ul class="space-y-4 text-xs font-light tracking-wide">
+                    <li><a href="index.html#home" class="hover:text-white hover:translate-x-1 inline-block transition-transform">Início</a></li>
+                    <li><a href="index.html#about" class="hover:text-white hover:translate-x-1 inline-block transition-transform">Sobre</a></li>
+                    <li><a href="index.html#services" class="hover:text-white hover:translate-x-1 inline-block transition-transform">Serviços</a></li>
+                    <li><a href="#" class="text-white hover:translate-x-1 inline-block transition-transform">Portfólio</a></li>
+                </ul>
+            </div>
+
+            <div class="md:col-span-4 lg:col-span-3">
+                <h4 class="serif-font text-2xl mb-8 text-white">Contato</h4>
+                <ul class="space-y-4 text-xs font-light tracking-wide">
+                    <li class="hover:text-white transition-colors cursor-pointer">ola@Prelúdio.com.br</li>
+                    <li class="hover:text-white transition-colors cursor-pointer">+55 (11) 99999-9999</li>
+                    <li class="leading-relaxed">Av. Paulista, 1000<br>São Paulo, SP</li>
+                </ul>
+            </div>
+
+            <div class="md:col-span-4 lg:col-span-3">
+                 <h4 class="serif-font text-2xl mb-8 text-white">Newsletter</h4>
+                 <p class="text-xs font-light text-wedding-beige/70 mb-6">Receba inspirações editoriais no seu e-mail.</p>
+                 <form class="flex flex-col gap-4">
+                     <input type="email" placeholder="Seu endereço de e-mail" class="bg-transparent border-b border-wedding-beige/30 py-3 text-xs focus:outline-none focus:border-wedding-olive text-white placeholder-wedding-beige/40 transition-colors">
+                     <button type="button" class="text-left text-xs tracking-[0.2em] uppercase text-wedding-olive mt-2 hover:text-white transition-colors w-max flex items-center gap-2 group">
+                        Inscrever-se
+                        <svg class="w-4 h-4 transform group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+                     </button>
+                 </form>
+            </div>
+        </div>
+
+        <div class="max-w-[90rem] mx-auto mt-20 pt-8 border-t border-wedding-beige/10 flex flex-col md:flex-row justify-between items-center text-[0.6rem] tracking-[0.2em] uppercase font-light text-wedding-beige/40">
+            <p>&copy; 2026 Prelúdio Wedding Planners. Todos os direitos reservados.</p>
+            <div class="flex gap-6 mt-6 md:mt-0">
+                <a href="#" class="hover:text-wedding-olive transition-colors">Instagram</a>
+            </div>
+        </div>
+    </footer>
+
+    <div id="gallery-modal" class="fixed inset-0 bg-wedding-light z-[100] hidden opacity-0 transition-opacity duration-500 overflow-y-auto">
+        <button onclick="closeGallery()" class="fixed top-6 right-6 md:top-10 md:right-10 z-50 text-wedding-dark hover:text-wedding-olive transition-colors bg-wedding-light/80 p-2 rounded-full backdrop-blur-sm">
+            <svg class="w-8 h-8 md:w-10 md:h-10" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1" d="M6 18L18 6M6 6l12 12"></path></svg>
+        </button>
+
+        <div class="pt-24 pb-12 px-6 text-center max-w-4xl mx-auto">
+            <p id="modal-subtitle" class="text-wedding-olive text-[0.6rem] tracking-[0.3em] uppercase mb-4"></p>
+            <h2 id="modal-title" class="serif-font text-5xl md:text-7xl text-wedding-dark mb-8"></h2>
+            <div class="w-px h-16 bg-wedding-olive/30 mx-auto"></div>
+        </div>
+
+        <div id="modal-grid" class="columns-1 md:columns-2 lg:columns-3 gap-6 space-y-6 px-6 md:px-12 pb-24 max-w-[90rem] mx-auto">
+        </div>
+    </div>
+
+    <script>
+        function toggleMobileMenu() {
+            const menu = document.getElementById('mobile-menu');
+            menu.classList.toggle('translate-x-full');
+        }
+
+        window.addEventListener('scroll', () => {
+            const nav = document.getElementById('navbar');
+            if (window.scrollY > 50) {
+                nav.classList.add('shadow-sm');
+                nav.classList.replace('py-6', 'py-4');
+            } else {
+                nav.classList.remove('shadow-sm');
+                nav.classList.replace('py-4', 'py-6');
+            }
+        });
+
+        function reveal() {
+            var reveals = document.querySelectorAll(".reveal");
+            for (var i = 0; i < reveals.length; i++) {
+                var windowHeight = window.innerHeight;
+                var elementTop = reveals[i].getBoundingClientRect().top;
+                if (elementTop < windowHeight - 100) {
+                    reveals[i].classList.add("active");
+                }
+            }
+        }
+        window.addEventListener("scroll", reveal);
+        reveal();
+
+        const galeriasDeFotos = {
+            'marina-joao': ['/img/marinaejoao.webp', '/img/full.webp', '/img/aliança.webp'],
+            'sofia-lucas': ['/img/sofiaelucas.webp', '/img/baloes.webp', '/img/casalkiss.webp'],
+            'camila-pedro': ['/img/camilaepedro.webp', '/img/aliancaeflor.webp'],
+            'isabela-thiago': ['/img/isabelaethiago.webp', '/img/nós fazemos.webp'],
+            'ana-rafael': ['/img/anaerafael.webp', '/img/casalpaisagem.webp'],
+            'luiza-marcos': ['/img/luisaemarcos.webp', '/img/jeremy-wong-weddings-K8KiCHh4WU4-unsplash.webp'],
+            'julia-fernando': ['/img/juliaefernando.webp', '/img/maosdadas.webp']
+        };
+
+        function openGallery(idCasal, nomeCasal, estilo) {
+            document.getElementById('modal-title').innerText = nomeCasal;
+            document.getElementById('modal-subtitle').innerText = estilo;
+            
+            const modalGrid = document.getElementById('modal-grid');
+            modalGrid.innerHTML = '';
+            
+            const fotos = galeriasDeFotos[idCasal] || [];
+            fotos.forEach(fotoUrl => {
+                const img = document.createElement('img');
+                img.src = fotoUrl;
+                img.className = 'w-full mb-6 rounded-sm object-cover shadow-sm';
+                modalGrid.appendChild(img);
+            });
+
+            const modal = document.getElementById('gallery-modal');
+            modal.classList.remove('hidden');
+            document.body.style.overflow = 'hidden';
+            
+            void modal.offsetWidth;
+            
+            modal.classList.remove('opacity-0');
+            modal.classList.add('opacity-100');
+        }
+
+        function closeGallery() {
+            const modal = document.getElementById('gallery-modal');
+            modal.classList.remove('opacity-100');
+            modal.classList.add('opacity-0');
+            document.body.style.overflow = '';
+            
+            setTimeout(() => {
+                modal.classList.add('hidden');
+            }, 500);
+        }
+    </script>
+</body>
+</html>
