@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- Fundo -->
+  <rect width="512" height="512" fill="#2C2C2C" rx="120" />
+  
+  <!-- Letra P Serifada -->
+  <text x="48%" y="56%" font-family="Times New Roman, Georgia, serif" font-size="340" fill="#E8E4D9" text-anchor="middle" dominant-baseline="middle" font-style="italic">P</text>
+  
+  <!-- Estrela/Brilho -->
+  <path d="M370 140 Q370 170 400 170 Q370 170 370 200 Q370 170 340 170 Q370 170 370 140 Z" fill="#9E9D89" />
+</svg>
